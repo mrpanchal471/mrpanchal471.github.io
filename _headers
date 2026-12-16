@@ -1,0 +1,8 @@
+# Long-term caching for hashed bundles and media (Netlify / Cloudflare Pages).
+# Vercel ignores this file and applies its own immutable caching to /assets.
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,24 @@
+{
+  "name": "AARVYA Interiors & Furniture — Interior Design & Custom Furniture",
+  "short_name": "AARVYA Interiors",
+  "description": "Premium interior design and custom furniture solutions for homes and commercial spaces in Jhansi, Uttar Pradesh.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#202020",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

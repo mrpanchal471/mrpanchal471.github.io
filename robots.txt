@@ -1,0 +1,6 @@
+# robots.txt — AARVYA Interiors & Furniture
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aarvya-interiors.surge.sh/sitemap.xml
